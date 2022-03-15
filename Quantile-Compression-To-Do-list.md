@@ -1,2 +1,4 @@
-* Command line tool
-  * decompression subcommand
+* Better primary example
+  * run snappy and zstd as comparators
+  * use real structopts
+  * print results as table
