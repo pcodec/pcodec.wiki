@@ -3,3 +3,4 @@
   * use real structopts
   * print results as table
   * support multiple runs
+* async streaming decompression interface
