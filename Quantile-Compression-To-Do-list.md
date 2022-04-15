@@ -3,4 +3,5 @@
   * use real structopts
   * print results as table
   * support multiple runs
-* async streaming decompression interface
+* define decompression behavior when running out of data
+* add as async-compression crate codec?
