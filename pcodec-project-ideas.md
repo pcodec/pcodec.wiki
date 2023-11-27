@@ -7,4 +7,4 @@
   * We might never need/want this; I'm not sure it's worth the extra complexity
 * The current compression levels only cover a very narrow range of the runtime/compressed size tradeoff;
   * We could make low levels use some clever tricks to skip the full sort.
-  * Could we get even better compression for higher levels without hurting decompression speed somehow?
+  * Could we get even better compression for higher levels, spending more compression time (but not more decompression time)?
