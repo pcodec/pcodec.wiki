@@ -8,3 +8,4 @@
 * The current compression levels only cover a very narrow range of the runtime/compressed size tradeoff;
   * We could make low levels use some clever tricks to skip the full sort.
   * Could we get even better compression for higher levels, spending more compression time (but not more decompression time)?
+* Remove some unsafe and panicky code paths. Probably none of these are reachable right now, but I'm using them in more places than I should.
