@@ -1,1 +1,1 @@
-Welcome to the quantile-compression wiki!
+Welcome to the Pcodec wiki!
