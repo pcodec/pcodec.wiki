@@ -7,3 +7,8 @@
 * The current compression levels only cover a very narrow range of the runtime/compressed size tradeoff;
   * We could make low levels use some clever tricks to skip the full sort.
   * Could we get even better compression for higher levels, spending more compression time (but not more decompression time)?
+* Add a float quantization mode
+  * Chooses some `k` and splits each float into its k most precise bits and the rest
+  * Would be useful if some f32-precise things are passed in as f64s, for instance
+  * Could reuse some of the float mult detection code
+* Write a white paper
