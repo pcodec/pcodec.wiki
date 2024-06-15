@@ -4,8 +4,5 @@
   * idea 1: actually pass the tokens through a lightweight LZ codec
   * idea 2: just run length encoding
   * We might never need/want this; I'm not sure it's worth the extra complexity
-* Add a float quantization mode
-  * Chooses some `k` and splits each float into its k most precise bits and the rest
-  * Would be useful if some f32-precise things are passed in as f64s, for instance
-  * Could reuse some of the float mult detection code
-* Write a white paper
+* Use the `num_traits` crate to simplify some of `NumberLike`, `Latent`, `FloatLike`.
+* Write paper
