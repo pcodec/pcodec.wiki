@@ -6,3 +6,4 @@
   * We might never need/want this; I'm not sure it's worth the extra complexity
 * Use the `num_traits` crate to simplify some of `NumberLike`, `Latent`, `FloatLike`.
 * Write paper
+* Replace some `set_len` usages with safer code
