@@ -7,3 +7,4 @@
 * Use the `num_traits` crate to simplify some of `NumberLike`, `Latent`, `FloatLike`.
 * Write paper
 * Replace some `set_len` usages with safer code
+* Make sure we use avx2, bmi1, bmi2 when available (and don't when they're not)
