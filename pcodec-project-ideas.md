@@ -7,3 +7,4 @@
 * Use the `num_traits` crate to simplify some of `NumberLike`, `Latent`, `FloatLike`.
 * Write paper
 * Replace some `set_len` usages with safer code
+* Add JVM (JNI?) bindings
