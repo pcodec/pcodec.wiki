@@ -9,3 +9,4 @@
 * Replace some `set_len` usages with safer code
 * Add JVM (JNI?) bindings
 * See if it makes sense to use `enum_dispatch` to cross dynamic/generic boundary
+* Make features for subsets of functionality (compress, decompress, half)
