@@ -6,4 +6,4 @@
 * Make features for subsets of functionality (compress, decompress, half)
 * Reduce binary size, informed by `cargo bloat --release -p pco_cli --filter 'pco'`
 * There are probably ways to improve the LZ delta compression algorithm
-* Host python documentation
+* Set up online python documentation generation
