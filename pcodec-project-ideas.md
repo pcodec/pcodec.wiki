@@ -4,5 +4,5 @@
 * Replace some `set_len` usages with safer code
 * Add JVM (JNI?) bindings
 * Reduce binary size, informed by `cargo bloat --release -p pco_cli --filter 'pco'`
-* There are probably ways to improve the LZ delta compression algorithm
+* There are probably ways to improve the LZ77-ish delta lookback algorithm
 * Set up online python documentation generation
