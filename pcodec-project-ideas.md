@@ -6,3 +6,4 @@
 * There are probably ways to improve the LZ77-ish delta lookback algorithm
 * Set up online python documentation generation
 * Reduce auto delta compression time, specifically when it tried Lookback delta on a subsample
+* Add debug logging for the interesting choices made during compression and decompression
