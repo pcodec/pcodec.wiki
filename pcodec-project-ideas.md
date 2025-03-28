@@ -6,4 +6,4 @@
 * Set up online python documentation generation
 * Reduce auto delta compression time, specifically when it tries Lookback delta on a subsample
 * Add debug logging for the interesting choices made during compression and decompression
-* Replace "scratch" memory buffers with an allocator
+* Replace "scratch" memory buffers with a memory arena+allocator
