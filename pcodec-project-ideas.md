@@ -1,5 +1,4 @@
 * Use the `num_traits` crate to simplify some of `Number`, `Latent`, `Float`.
-* Replace some `set_len` usages with safer code
 * Reduce binary size, informed by `cargo bloat --release -p pco_cli --filter 'pco'`
 * There are probably ways to improve the LZ77-ish delta lookback algorithm
 * Reduce auto delta compression time, specifically when it tries Lookback delta on a subsample
